@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|e:\\c#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\projectected\\projectected\\page\\updatepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\page\\updatepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\page\\updatepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\page\\updatepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\page\\settingpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\page\\settingpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\page\\settingpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\page\\settingpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\page\\goalpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\page\\goalpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\page\\donatepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\page\\donatepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\page\\donatepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\page\\donatepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\view\\goalselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\view\\goalselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\view\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\view\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\controls\\selectbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\controls\\selectbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\controls\\selectbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\controls\\selectbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\view\\goalselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\view\\goalselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\controls\\settingpic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\controls\\settingpic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\projectected\\controls\\settingpic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8017B815-9506-45CB-99CB-BBDB6883B217}|Projectected\\Projectected.csproj|solutionrelative:projectected\\controls\\settingpic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DonatePage.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\DonatePage.cs",
+              "RelativeDocumentMoniker": "Projectected\\Page\\DonatePage.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\DonatePage.cs [\uB514\uC790\uC778]*",
+              "RelativeToolTip": "Projectected\\Page\\DonatePage.cs [\uB514\uC790\uC778]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T09:55:09.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\Login.cs",
+              "RelativeDocumentMoniker": "Projectected\\View\\Login.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\Login.cs [\uB514\uC790\uC778]*",
+              "RelativeToolTip": "Projectected\\View\\Login.cs [\uB514\uC790\uC778]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T01:32:18.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\MainForm.cs",
+              "RelativeDocumentMoniker": "Projectected\\View\\MainForm.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\MainForm.cs",
+              "RelativeToolTip": "Projectected\\View\\MainForm.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswE4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T10:06:08.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SettingPage.cs",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\SettingPage.cs",
+              "RelativeDocumentMoniker": "Projectected\\Page\\SettingPage.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\SettingPage.cs",
+              "RelativeToolTip": "Projectected\\Page\\SettingPage.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAawEAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T07:21:46.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdatePage.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\UpdatePage.cs",
+              "RelativeDocumentMoniker": "Projectected\\Page\\UpdatePage.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\UpdatePage.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Projectected\\Page\\UpdatePage.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T04:57:46.16Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdatePage.cs",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\UpdatePage.cs",
+              "RelativeDocumentMoniker": "Projectected\\Page\\UpdatePage.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\UpdatePage.cs",
+              "RelativeToolTip": "Projectected\\Page\\UpdatePage.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAtwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T04:50:38.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainForm.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\MainForm.cs",
+              "RelativeDocumentMoniker": "Projectected\\View\\MainForm.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\MainForm.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Projectected\\View\\MainForm.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T10:06:06.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GoalPage.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\GoalPage.cs",
+              "RelativeDocumentMoniker": "Projectected\\Page\\GoalPage.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\GoalPage.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Projectected\\Page\\GoalPage.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T04:57:45.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GoalSelect.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\GoalSelect.cs",
+              "RelativeDocumentMoniker": "Projectected\\View\\GoalSelect.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\GoalSelect.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Projectected\\View\\GoalSelect.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T06:15:49.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SelectBar.cs",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Controls\\SelectBar.cs",
+              "RelativeDocumentMoniker": "Projectected\\Controls\\SelectBar.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Controls\\SelectBar.cs",
+              "RelativeToolTip": "Projectected\\Controls\\SelectBar.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAhwCgAAACRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T06:16:08.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DonatePage.cs",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\DonatePage.cs",
+              "RelativeDocumentMoniker": "Projectected\\Page\\DonatePage.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\DonatePage.cs",
+              "RelativeToolTip": "Projectected\\Page\\DonatePage.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAjwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T04:57:49.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SettingPage.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\SettingPage.cs",
+              "RelativeDocumentMoniker": "Projectected\\Page\\SettingPage.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Page\\SettingPage.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Projectected\\Page\\SettingPage.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T06:29:48.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GoalSelect.cs",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\GoalSelect.cs",
+              "RelativeDocumentMoniker": "Projectected\\View\\GoalSelect.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\View\\GoalSelect.cs",
+              "RelativeToolTip": "Projectected\\View\\GoalSelect.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAawBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T06:15:52.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SelectBar.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Controls\\SelectBar.cs",
+              "RelativeDocumentMoniker": "Projectected\\Controls\\SelectBar.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Controls\\SelectBar.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Projectected\\Controls\\SelectBar.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T06:16:06.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Data.cs",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Data.cs",
+              "RelativeDocumentMoniker": "Projectected\\Data.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Data.cs",
+              "RelativeToolTip": "Projectected\\Data.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvz4AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T01:46:07.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SettingPic.cs",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Controls\\SettingPic.cs",
+              "RelativeDocumentMoniker": "Projectected\\Controls\\SettingPic.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Controls\\SettingPic.cs",
+              "RelativeToolTip": "Projectected\\Controls\\SettingPic.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAYwDIAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T07:38:17.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SettingPic.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Controls\\SettingPic.cs",
+              "RelativeDocumentMoniker": "Projectected\\Controls\\SettingPic.cs",
+              "ToolTip": "E:\\C#\\\uC5F0\uC2B5\uD30C\uC77C\\2024\uC804\uB0A8_100\uD37C\uC644\uC131\\Projectected\\Projectected\\Controls\\SettingPic.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Projectected\\Controls\\SettingPic.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T07:34:15.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

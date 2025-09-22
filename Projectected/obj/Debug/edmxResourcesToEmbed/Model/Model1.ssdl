@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="global_goalsModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="donate">
+    <Key>
+      <PropertyRef Name="No" />
+    </Key>
+    <Property Name="No" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="User_no" Type="int" Nullable="false" />
+    <Property Name="Goal_no" Type="int" Nullable="false" />
+    <Property Name="Totalamount" Type="money" Nullable="false" />
+    <Property Name="Directamount" Type="money" Nullable="false" />
+    <Property Name="Indirectamount" Type="money" Nullable="false" />
+    <Property Name="Date" Type="date" Nullable="false" />
+    <Property Name="Time" Type="time" Precision="7" Nullable="false" />
+  </EntityType>
+  <EntityType Name="goals">
+    <Key>
+      <PropertyRef Name="No" />
+    </Key>
+    <Property Name="No" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Eng" Type="varchar(max)" Nullable="false" />
+    <Property Name="Kor" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Keycontent" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Content" Type="nvarchar(max)" Nullable="false" />
+  </EntityType>
+  <EntityType Name="updates">
+    <Key>
+      <PropertyRef Name="No" />
+    </Key>
+    <Property Name="No" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Title" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Division" Type="nvarchar" MaxLength="10" Nullable="false" />
+  </EntityType>
+  <EntityType Name="user">
+    <Key>
+      <PropertyRef Name="No" />
+    </Key>
+    <Property Name="No" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Id" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="Pw" Type="varchar" MaxLength="30" Nullable="false" />
+    <Property Name="Telephone" Type="varchar" MaxLength="13" />
+    <Property Name="Card" Type="varchar" MaxLength="19" />
+    <Property Name="Valid_thru" Type="varchar" MaxLength="5" />
+    <Property Name="Cvc" Type="int" />
+    <Property Name="Point" Type="int" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_donate_goal">
+    <End Role="goals" Type="Self.goals" Multiplicity="1" />
+    <End Role="donate" Type="Self.donate" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="goals">
+        <PropertyRef Name="No" />
+      </Principal>
+      <Dependent Role="donate">
+        <PropertyRef Name="Goal_no" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_donate_user">
+    <End Role="user" Type="Self.user" Multiplicity="1" />
+    <End Role="donate" Type="Self.donate" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="user">
+        <PropertyRef Name="No" />
+      </Principal>
+      <Dependent Role="donate">
+        <PropertyRef Name="User_no" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="global_goalsModelStoreContainer">
+    <EntitySet Name="donate" EntityType="Self.donate" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="goals" EntityType="Self.goals" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="updates" EntityType="Self.updates" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="user" EntityType="Self.user" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_donate_goal" Association="Self.FK_donate_goal">
+      <End Role="goals" EntitySet="goals" />
+      <End Role="donate" EntitySet="donate" />
+    </AssociationSet>
+    <AssociationSet Name="FK_donate_user" Association="Self.FK_donate_user">
+      <End Role="user" EntitySet="user" />
+      <End Role="donate" EntitySet="donate" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

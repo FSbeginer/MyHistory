@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="global_goalsModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="donate">
+          <Key>
+            <PropertyRef Name="No" />
+          </Key>
+          <Property Name="No" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="User_no" Type="int" Nullable="false" />
+          <Property Name="Goal_no" Type="int" Nullable="false" />
+          <Property Name="Totalamount" Type="money" Nullable="false" />
+          <Property Name="Directamount" Type="money" Nullable="false" />
+          <Property Name="Indirectamount" Type="money" Nullable="false" />
+          <Property Name="Date" Type="date" Nullable="false" />
+          <Property Name="Time" Type="time" Precision="7" Nullable="false" />
+        </EntityType>
+        <EntityType Name="goals">
+          <Key>
+            <PropertyRef Name="No" />
+          </Key>
+          <Property Name="No" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Eng" Type="varchar(max)" Nullable="false" />
+          <Property Name="Kor" Type="nvarchar(max)" Nullable="false" />
+          <Property Name="Keycontent" Type="nvarchar(max)" Nullable="false" />
+          <Property Name="Content" Type="nvarchar(max)" Nullable="false" />
+        </EntityType>
+        <EntityType Name="updates">
+          <Key>
+            <PropertyRef Name="No" />
+          </Key>
+          <Property Name="No" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Title" Type="nvarchar(max)" Nullable="false" />
+          <Property Name="Division" Type="nvarchar" MaxLength="10" Nullable="false" />
+        </EntityType>
+        <EntityType Name="user">
+          <Key>
+            <PropertyRef Name="No" />
+          </Key>
+          <Property Name="No" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Name" Type="nvarchar(max)" Nullable="false" />
+          <Property Name="Id" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="Pw" Type="varchar" MaxLength="30" Nullable="false" />
+          <Property Name="Telephone" Type="varchar" MaxLength="13" />
+          <Property Name="Card" Type="varchar" MaxLength="19" />
+          <Property Name="Valid_thru" Type="varchar" MaxLength="5" />
+          <Property Name="Cvc" Type="int" />
+          <Property Name="Point" Type="int" Nullable="false" />
+        </EntityType>
+        <Association Name="FK_donate_goal">
+          <End Role="goals" Type="Self.goals" Multiplicity="1" />
+          <End Role="donate" Type="Self.donate" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="goals">
+              <PropertyRef Name="No" />
+            </Principal>
+            <Dependent Role="donate">
+              <PropertyRef Name="Goal_no" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_donate_user">
+          <End Role="user" Type="Self.user" Multiplicity="1" />
+          <End Role="donate" Type="Self.donate" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="user">
+              <PropertyRef Name="No" />
+            </Principal>
+            <Dependent Role="donate">
+              <PropertyRef Name="User_no" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="global_goalsModelStoreContainer">
+          <EntitySet Name="donate" EntityType="Self.donate" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="goals" EntityType="Self.goals" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="updates" EntityType="Self.updates" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="user" EntityType="Self.user" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK_donate_goal" Association="Self.FK_donate_goal">
+            <End Role="goals" EntitySet="goals" />
+            <End Role="donate" EntitySet="donate" />
+          </AssociationSet>
+          <AssociationSet Name="FK_donate_user" Association="Self.FK_donate_user">
+            <End Role="user" EntitySet="user" />
+            <End Role="donate" EntitySet="donate" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="global_goalsModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="donate">
+          <Key>
+            <PropertyRef Name="No" />
+          </Key>
+          <Property Name="No" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="User_no" Type="Int32" Nullable="false" />
+          <Property Name="Goal_no" Type="Int32" Nullable="false" />
+          <Property Name="Totalamount" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+          <Property Name="Directamount" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+          <Property Name="Indirectamount" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+          <Property Name="Date" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Time" Type="Time" Nullable="false" Precision="7" />
+          <NavigationProperty Name="goals" Relationship="Self.FK_donate_goal" FromRole="donate" ToRole="goals" />
+          <NavigationProperty Name="user" Relationship="Self.FK_donate_user" FromRole="donate" ToRole="user" />
+        </EntityType>
+        <EntityType Name="goals">
+          <Key>
+            <PropertyRef Name="No" />
+          </Key>
+          <Property Name="No" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Eng" Type="String" MaxLength="Max" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Kor" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Keycontent" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Content" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="donate" Relationship="Self.FK_donate_goal" FromRole="goals" ToRole="donate" />
+        </EntityType>
+        <EntityType Name="updates">
+          <Key>
+            <PropertyRef Name="No" />
+          </Key>
+          <Property Name="No" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Title" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Division" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+        </EntityType>
+        <EntityType Name="user">
+          <Key>
+            <PropertyRef Name="No" />
+          </Key>
+          <Property Name="No" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Id" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Pw" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Telephone" Type="String" MaxLength="13" FixedLength="false" Unicode="false" />
+          <Property Name="Card" Type="String" MaxLength="19" FixedLength="false" Unicode="false" />
+          <Property Name="Valid_thru" Type="String" MaxLength="5" FixedLength="false" Unicode="false" />
+          <Property Name="Cvc" Type="Int32" />
+          <Property Name="Point" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="donate" Relationship="Self.FK_donate_user" FromRole="user" ToRole="donate" />
+        </EntityType>
+        <Association Name="FK_donate_goal">
+          <End Role="goals" Type="Self.goals" Multiplicity="1" />
+          <End Role="donate" Type="Self.donate" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="goals">
+              <PropertyRef Name="No" />
+            </Principal>
+            <Dependent Role="donate">
+              <PropertyRef Name="Goal_no" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_donate_user">
+          <End Role="user" Type="Self.user" Multiplicity="1" />
+          <End Role="donate" Type="Self.donate" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="user">
+              <PropertyRef Name="No" />
+            </Principal>
+            <Dependent Role="donate">
+              <PropertyRef Name="User_no" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="global_goalsEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="donate" EntityType="Self.donate" />
+          <EntitySet Name="goals" EntityType="Self.goals" />
+          <EntitySet Name="updates" EntityType="Self.updates" />
+          <EntitySet Name="user" EntityType="Self.user" />
+          <AssociationSet Name="FK_donate_goal" Association="Self.FK_donate_goal">
+            <End Role="goals" EntitySet="goals" />
+            <End Role="donate" EntitySet="donate" />
+          </AssociationSet>
+          <AssociationSet Name="FK_donate_user" Association="Self.FK_donate_user">
+            <End Role="user" EntitySet="user" />
+            <End Role="donate" EntitySet="donate" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="global_goalsModelStoreContainer" CdmEntityContainer="global_goalsEntities">
+          <EntitySetMapping Name="donate">
+            <EntityTypeMapping TypeName="global_goalsModel.donate">
+              <MappingFragment StoreEntitySet="donate">
+                <ScalarProperty Name="No" ColumnName="No" />
+                <ScalarProperty Name="User_no" ColumnName="User_no" />
+                <ScalarProperty Name="Goal_no" ColumnName="Goal_no" />
+                <ScalarProperty Name="Totalamount" ColumnName="Totalamount" />
+                <ScalarProperty Name="Directamount" ColumnName="Directamount" />
+                <ScalarProperty Name="Indirectamount" ColumnName="Indirectamount" />
+                <ScalarProperty Name="Date" ColumnName="Date" />
+                <ScalarProperty Name="Time" ColumnName="Time" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="goals">
+            <EntityTypeMapping TypeName="global_goalsModel.goals">
+              <MappingFragment StoreEntitySet="goals">
+                <ScalarProperty Name="No" ColumnName="No" />
+                <ScalarProperty Name="Eng" ColumnName="Eng" />
+                <ScalarProperty Name="Kor" ColumnName="Kor" />
+                <ScalarProperty Name="Keycontent" ColumnName="Keycontent" />
+                <ScalarProperty Name="Content" ColumnName="Content" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="updates">
+            <EntityTypeMapping TypeName="global_goalsModel.updates">
+              <MappingFragment StoreEntitySet="updates">
+                <ScalarProperty Name="No" ColumnName="No" />
+                <ScalarProperty Name="Title" ColumnName="Title" />
+                <ScalarProperty Name="Division" ColumnName="Division" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="user">
+            <EntityTypeMapping TypeName="global_goalsModel.user">
+              <MappingFragment StoreEntitySet="user">
+                <ScalarProperty Name="No" ColumnName="No" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Id" ColumnName="Id" />
+                <ScalarProperty Name="Pw" ColumnName="Pw" />
+                <ScalarProperty Name="Telephone" ColumnName="Telephone" />
+                <ScalarProperty Name="Card" ColumnName="Card" />
+                <ScalarProperty Name="Valid_thru" ColumnName="Valid_thru" />
+                <ScalarProperty Name="Cvc" ColumnName="Cvc" />
+                <ScalarProperty Name="Point" ColumnName="Point" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="없음" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

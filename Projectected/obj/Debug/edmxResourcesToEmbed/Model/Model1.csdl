@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="global_goalsModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="donate">
+    <Key>
+      <PropertyRef Name="No" />
+    </Key>
+    <Property Name="No" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="User_no" Type="Int32" Nullable="false" />
+    <Property Name="Goal_no" Type="Int32" Nullable="false" />
+    <Property Name="Totalamount" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+    <Property Name="Directamount" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+    <Property Name="Indirectamount" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+    <Property Name="Date" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Time" Type="Time" Nullable="false" Precision="7" />
+    <NavigationProperty Name="goals" Relationship="Self.FK_donate_goal" FromRole="donate" ToRole="goals" />
+    <NavigationProperty Name="user" Relationship="Self.FK_donate_user" FromRole="donate" ToRole="user" />
+  </EntityType>
+  <EntityType Name="goals">
+    <Key>
+      <PropertyRef Name="No" />
+    </Key>
+    <Property Name="No" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Eng" Type="String" MaxLength="Max" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Kor" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Keycontent" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Content" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="donate" Relationship="Self.FK_donate_goal" FromRole="goals" ToRole="donate" />
+  </EntityType>
+  <EntityType Name="updates">
+    <Key>
+      <PropertyRef Name="No" />
+    </Key>
+    <Property Name="No" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Title" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Division" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+  </EntityType>
+  <EntityType Name="user">
+    <Key>
+      <PropertyRef Name="No" />
+    </Key>
+    <Property Name="No" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Id" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Pw" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Telephone" Type="String" MaxLength="13" FixedLength="false" Unicode="false" />
+    <Property Name="Card" Type="String" MaxLength="19" FixedLength="false" Unicode="false" />
+    <Property Name="Valid_thru" Type="String" MaxLength="5" FixedLength="false" Unicode="false" />
+    <Property Name="Cvc" Type="Int32" />
+    <Property Name="Point" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="donate" Relationship="Self.FK_donate_user" FromRole="user" ToRole="donate" />
+  </EntityType>
+  <Association Name="FK_donate_goal">
+    <End Role="goals" Type="Self.goals" Multiplicity="1" />
+    <End Role="donate" Type="Self.donate" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="goals">
+        <PropertyRef Name="No" />
+      </Principal>
+      <Dependent Role="donate">
+        <PropertyRef Name="Goal_no" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_donate_user">
+    <End Role="user" Type="Self.user" Multiplicity="1" />
+    <End Role="donate" Type="Self.donate" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="user">
+        <PropertyRef Name="No" />
+      </Principal>
+      <Dependent Role="donate">
+        <PropertyRef Name="User_no" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="global_goalsEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="donate" EntityType="Self.donate" />
+    <EntitySet Name="goals" EntityType="Self.goals" />
+    <EntitySet Name="updates" EntityType="Self.updates" />
+    <EntitySet Name="user" EntityType="Self.user" />
+    <AssociationSet Name="FK_donate_goal" Association="Self.FK_donate_goal">
+      <End Role="goals" EntitySet="goals" />
+      <End Role="donate" EntitySet="donate" />
+    </AssociationSet>
+    <AssociationSet Name="FK_donate_user" Association="Self.FK_donate_user">
+      <End Role="user" EntitySet="user" />
+      <End Role="donate" EntitySet="donate" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

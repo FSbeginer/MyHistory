@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="global_goalsModelStoreContainer" CdmEntityContainer="global_goalsEntities">
+    <EntitySetMapping Name="donate">
+      <EntityTypeMapping TypeName="global_goalsModel.donate">
+        <MappingFragment StoreEntitySet="donate">
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="User_no" ColumnName="User_no" />
+          <ScalarProperty Name="Goal_no" ColumnName="Goal_no" />
+          <ScalarProperty Name="Totalamount" ColumnName="Totalamount" />
+          <ScalarProperty Name="Directamount" ColumnName="Directamount" />
+          <ScalarProperty Name="Indirectamount" ColumnName="Indirectamount" />
+          <ScalarProperty Name="Date" ColumnName="Date" />
+          <ScalarProperty Name="Time" ColumnName="Time" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="goals">
+      <EntityTypeMapping TypeName="global_goalsModel.goals">
+        <MappingFragment StoreEntitySet="goals">
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="Eng" ColumnName="Eng" />
+          <ScalarProperty Name="Kor" ColumnName="Kor" />
+          <ScalarProperty Name="Keycontent" ColumnName="Keycontent" />
+          <ScalarProperty Name="Content" ColumnName="Content" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="updates">
+      <EntityTypeMapping TypeName="global_goalsModel.updates">
+        <MappingFragment StoreEntitySet="updates">
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Division" ColumnName="Division" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="user">
+      <EntityTypeMapping TypeName="global_goalsModel.user">
+        <MappingFragment StoreEntitySet="user">
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Pw" ColumnName="Pw" />
+          <ScalarProperty Name="Telephone" ColumnName="Telephone" />
+          <ScalarProperty Name="Card" ColumnName="Card" />
+          <ScalarProperty Name="Valid_thru" ColumnName="Valid_thru" />
+          <ScalarProperty Name="Cvc" ColumnName="Cvc" />
+          <ScalarProperty Name="Point" ColumnName="Point" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
