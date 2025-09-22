@@ -1,0 +1,65 @@
+C:\Users\user\source\repos\Project\Project\bin\Debug\Project.exe.config
+C:\Users\user\source\repos\Project\Project\bin\Debug\Project.exe
+C:\Users\user\source\repos\Project\Project\bin\Debug\Project.pdb
+C:\Users\user\source\repos\Project\Project\bin\Debug\EntityFramework.dll
+C:\Users\user\source\repos\Project\Project\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\user\source\repos\Project\Project\bin\Debug\EntityFramework.xml
+C:\Users\user\source\repos\Project\Project\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\user\source\repos\Project\Project\bin\Debug\ko\EntityFramework.resources.dll
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.BF.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.MainForm.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.Properties.Resources.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.csproj.Up2Date
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.exe
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.pdb
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.Contorls.MainLogo.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.AdminLogin.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.LoginForm.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.UserMian.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.ffReserVation.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.Mypage.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.SelectLocation.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.Calendar.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.ScheduleList.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.SeatList.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.Contorls.PanelSeatList.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.AdminMian.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.UserInfo.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.View.ChartForm.resources
+C:\Users\user\source\repos\Project\Project\obj\Debug\Project.Contorls.UserInfoPanel.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\bin\Debug\Project.exe.config
+E:\힣2025지방대회 시험본$\1과제\Project\Project\bin\Debug\Project.exe
+E:\힣2025지방대회 시험본$\1과제\Project\Project\bin\Debug\Project.pdb
+E:\힣2025지방대회 시험본$\1과제\Project\Project\bin\Debug\EntityFramework.dll
+E:\힣2025지방대회 시험본$\1과제\Project\Project\bin\Debug\EntityFramework.SqlServer.dll
+E:\힣2025지방대회 시험본$\1과제\Project\Project\bin\Debug\EntityFramework.xml
+E:\힣2025지방대회 시험본$\1과제\Project\Project\bin\Debug\EntityFramework.SqlServer.xml
+E:\힣2025지방대회 시험본$\1과제\Project\Project\bin\Debug\ko\EntityFramework.resources.dll
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.csproj.AssemblyReference.cache
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.exe.config
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.BF.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.Contorls.MainLogo.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.Contorls.PanelSeatList.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.Contorls.UserInfoPanel.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.MainForm.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.Properties.Resources.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.AdminLogin.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.AdminMian.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.Calendar.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.ChartForm.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.ffReserVation.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.LoginForm.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.Mypage.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.ScheduleList.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.SeatList.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.SelectLocation.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.UserInfo.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.View.UserMian.resources
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.csproj.GenerateResource.cache
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.csproj.CoreCompileInputs.cache
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.csproj.Up2Date
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.exe
+E:\힣2025지방대회 시험본$\1과제\Project\Project\obj\Debug\Project.pdb
